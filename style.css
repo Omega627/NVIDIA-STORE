@@ -1,0 +1,113 @@
+/* Base styling */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #0b0f14;
+    color: #e5e7eb;
+    font-family: "Segoe UI","Arial, sans-serif;
+}
+
+/*===== NAVIGATION ===== */
+
+nav {
+    padding: 20px 40px;
+}
+
+nav a {
+    color: #e5e7eb;
+    text-decoration: none;
+    margin-right: 25px;
+    font-weight: 600;
+}
+
+nav a:hover {
+    color:#76b900;
+}
+/* ===== Heading & TEXT ===== */
+
+h1 {
+    color:#76b900;
+    margin: 40px;
+}
+
+p{
+    
+    line-height: 1.6;
+}
+
+/*_________ STORE CATEGORIES (ADD BELOW HERE) _________ */
+
+.store-categories {
+    display: flex;
+    gap: 30px;
+    padding: 40px;
+}
+
+.category {
+
+color:#76b900;
+font-weight: 600;
+border: 1px solid  #76b900;
+padding: 12px 20px;
+}
+
+
+/* =================================
+    PRODUCT CARDS (STORE PAGE)
+   ================================= */
+
+   .products {
+    display:flex;
+    gap: 30px;
+    padding: 40px;
+    flex-wrap: wrap;
+    align-items: stretch;
+   }
+
+   .product {
+    background: #0f1621;
+    border: 1px solid #1f2937;
+    padding: 20px;
+    width: 280px;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    transition: all 0.3s ease;
+   }
+
+   .product img {
+     width: 100%;
+     height: 200px;
+     object-fit: contain;
+     display: block;
+     margin-bottom: 15px;
+   }
+
+   .product h3 {
+    color: #ffffff;
+    margin: 15px 0 10px;
+   }
+
+   .product p {
+    color: #cbd5e1;
+   }
+
+   /* ===== NVIDIA TAG ===== */
+   .fulfilled {
+    color:#76b900;
+    font-weight: 600;
+    margin-top: 10px;
+   }
+
+   /* Hover effect */
+
+   .product:hover {
+    background: rgba(118, 185, 0, 0.05);
+    border-color:  #76b900;
+    box-shadow: 0 0 25px rgba(118, 185, 0, 0.35);
+   }
